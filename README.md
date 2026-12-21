@@ -1,3 +1,5 @@
+> **Moved:** development continues in the consolidated monorepo [atatotata/kerosene-addons](https://github.com/atatotata/kerosene-addons) under `addons/mapesp/`. This repository is archived; it is kept so existing releases and links keep working.
+
 # Map ESP (Kerosene addon)
 
 Map ESP as a standalone `.asi` addon for **stock Kerosene v0.11.0-alpha** and
